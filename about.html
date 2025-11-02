@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Pomodoro</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    /* CSS ถูกรวมอยู่ในนี้เพื่อความง่ายในการคัดลอก */
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+    body {
+      background: url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1600&q=80')
+                  no-repeat center center/cover;
+      height: 100vh; color: white; display: flex; flex-direction: column;
+    }
+    nav {
+      width: 100%; display: flex; justify-content: space-between; align-items: center;
+      padding: 15px 60px; background: rgba(0, 0, 0, 0.3); backdrop-filter: blur(6px);
+      position: sticky; top: 0; z-index: 100;
+    }
+    .logo { font-size: 24px; font-weight: 600; }
+    .nav-links { list-style: none; display: flex; }
+    .nav-links li { margin: 0 15px; }
+    .nav-links a { text-decoration: none; color: white; opacity: 0.8; transition: opacity 0.3s; }
+    .nav-links a:hover { opacity: 1; }
+    
+    /* ---------------- Content Styles ---------------- */
+    main {
+        flex-grow: 1;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .content-box {
+      background: rgba(0, 0, 0, 0.5);
+      padding: 40px;
+      border-radius: 10px;
+      max-width: 800px;
+      margin: 20px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+      text-align: left;
+    }
+    .content-box h1, .content-box h2 {
+      color: #4fa3ff;
+      margin-bottom: 15px;
+    }
+    .content-box p, .content-box ul {
+      line-height: 1.8;
+      margin-bottom: 20px;
+    }
+    .content-box ul {
+      padding-left: 20px;
+    }
+    .back-btn {
+        display: inline-block;
+        margin-top: 20px;
+        padding: 10px 20px;
+        background-color: #4fa3ff;
+        color: white;
+        text-decoration: none;
+        border-radius: 5px;
+        transition: background-color 0.3s;
+    }
+    .back-btn:hover {
+        background-color: #3a8cd9;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="logo">Pomodoro</div>
+    <ul class="nav-links">
+      <li><a href="index.php">Timer</a></li>
+      <li><a href="about.html" style="color:#4fa3ff;">About Pomodoro</a></li>
+      <li><a href="logout.php">Logout</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <div class="content-box">
+      <h1>About Pomodoro Technique</h1>
+      <p>
+        The <strong>Pomodoro Technique</strong> is a time management method developed by Francesco Cirillo in the late 1980s.
+        The main goal of this technique is to improve focus, productivity, and work efficiency by breaking tasks into short intervals called “Pomodoros,” typically lasting **25 minutes**, followed by a **short break (5 minutes)**, and a **long break (15 minutes)** after four cycles.
+      </p>
+
+      <h2>Objectives:</h2>
+      <ul>
+        <li>To help users maintain focus and reduce procrastination.</li>
+        <li>To increase productivity through structured work and rest cycles.</li>
+        <li>To encourage effective time tracking and self-discipline.</li>
+      </ul>
+
+      <h2>Benefits:</h2>
+      <ul>
+        <li>Improves concentration and prevents burnout.</li>
+        <li>Enhances task management and prioritization.</li>
+        <li>Builds consistent work habits and motivation.</li>
+      </ul>
+
+      <a href="index.php" class="back-btn">← Back to Timer</a>
+    </div>
+  </main>
+</body>
+</html>
